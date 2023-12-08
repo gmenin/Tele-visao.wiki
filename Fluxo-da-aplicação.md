@@ -58,7 +58,7 @@ O armazenamento seguro de credenciais é realizado pelo próprio banc. Ele tamb�
 3. O servidor atualiza a base de dados e notifica todos os dispositivos conectados.
 4. As alterações propagam-se instantaneamente em todos os dispositivos autenticados.
 
-### Usuário: Requisitante | Solicitar exames
+### 2. Usuário: Requisitante | Solicitar exames
 
 [Imagem da tela]()
 
@@ -72,7 +72,7 @@ A implementação da funcionalidade de solicitar exames inclui um formulário de
 2. Examinador que está disponível, poderá realizar o exame conforme disponibilidade
 3. Esse exame é enviado para laudar e volta para o nosso requisitante com os dados, o que trás a próxima funcionalidade relacionada.
 
-### Usuário: Requisitante | Ver laudos
+### 2. Usuário: Requisitante | Ver laudos
 
 [imagem da tela]()
 
@@ -86,7 +86,7 @@ A funcionalidade de ver laudos tem como objetivo proporcionar ao nosso usuário 
 2. O aplicativo utiliza os dados das coletas realizadas que já foram analisadas
 3. Os dados ficam em Ver Laudos para acesso.
 
-### Usuário: Examinador | Coletas em andamento
+### 3. Usuário: Examinador | Coletas em andamento
 
 [imagem da tela]()
 
@@ -103,7 +103,7 @@ O examinador da semana possuirá uma tag atribuída ao seu usuário e visível a
 5. A coleta se torna Coleta Feita.
 6. A coleta irá para o oftalmologista
 
-### Usuário: Examinador | Exames Pendentes
+### 3. Usuário: Examinador | Exames Pendentes
 
 [imagem da tela]()
 
@@ -118,7 +118,7 @@ O usuário examinador pode ver a lista de coletas pendentes à serem realizadas.
 3. Aguarda ser escolhida pelo examinador
 
 
-### Usuário: Examinador | Coletas feitas
+### 3. Usuário: Examinador | Coletas feitas
 
 [imagem da tela]()
 
@@ -132,7 +132,7 @@ Após os dados serem preenchidos durante a Coleta em Andamento, o examinador ter
 2. Se torna uma coleta feita
 3. Aguarda laudo do oftalmologista
 
-### Usuário: Examinador | Coletas feitas
+### 3. Usuário: Examinador | Coletas feitas
 
 [imagem da tela]()
 
@@ -146,7 +146,7 @@ Após os dados serem preenchidos durante a Coleta em Andamento, o examinador ter
 2. Se torna uma coleta feita
 3. Aguarda laudo do oftalmologista
 
-### Usuário: Oftalmologista | Exames Pendentes
+### 4. Usuário: Oftalmologista | Exames Pendentes
 
 [imagem da tela]()
 
@@ -161,7 +161,7 @@ Após uma coleta ser realizada com sucesso, ela se torna um exame pendente ao of
 3. Preenche os dados do laudo
 4. Este laudo será um laudo concluído em Ver Laudos.
 
-### Usuário: Oftalmologista | Ver Laudos
+### 4. Usuário: Oftalmologista | Ver Laudos
 
 [imagem da tela]()
 
@@ -174,7 +174,7 @@ Os dados preenchidos no formulário ficam disponíveis para acesso do usuário. 
 1. Laudo é concluído e encaminhado para Ver Laudos
 2. Laudo é enviado para o requisitante referente à necessidade do paciente
 
-### Usuário: Administrador | Cadastrar Local
+### 5. Usuário: Administrador | Cadastrar Local
 
 [imagem da tela]()
 
@@ -186,7 +186,7 @@ Pensando que os centros médicos envolvidos no processo de análise das imagens 
 
 1. Inserir o nome do local a ser cadastrado 
 
-### Usuário: Administrador | Autorizar usuários
+### 5. Usuário: Administrador | Autorizar usuários
 
 [imagem da tela]()
 
@@ -200,7 +200,7 @@ Pensando que novas pessoas podem ser adicionadas em um local como parte da equip
 2. Definir de qual local é a pessoa
 3. Autorizar seu perfil
 
-### Usuário: Administrador | Verificar usuários
+### 5. Usuário: Administrador | Verificar usuários
 
 [imagem da tela]()
 
@@ -212,7 +212,7 @@ Pensando que pessoas podem estar ou não adicionadas em um local como parte da e
 
 1. O administrador pode visualizar o nome dos usuários autorizados
 
-### Usuário: Administrador | Selecionar examinador da semana 
+### 5. Usuário: Administrador | Selecionar examinador da semana 
 
 [imagem da tela]()
 
