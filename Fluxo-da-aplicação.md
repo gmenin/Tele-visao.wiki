@@ -6,18 +6,12 @@ Welcome to the Tele-visao wiki!
 
 O protótipo foi realizado no projeto prévio, dando forma ao que foi elaborado durante os requisitos. Assim, determinou-se o que seria o MVP. Os arquivos de product vision, requisitos e mockups podem ser fornecidos a título de prover os dados que forma utilizados para basear esta pesquisa.
 
-### Stack
 
-- React utilizando node.js
-- Uso do EXPO para facilitar os testes do aplicativo em browser, dispositivos android e dispositivos IOS.
-
-### Fluxo do App
-
-## Introdução
+### Introdução
 
 Este documento representa um documento técnico abrangente para o aplicativo móvel, meticulosamente desenvolvido utilizando React (JavaScript) e Expo. Aqui, descrevemos detalhadamente a arquitetura, as tecnologias adotadas e as funcionalidades essenciais.
 
-### Stack Tecnológica
+### Stack 
 
 O aplicativo é fundamentado nas seguintes tecnologias de vanguarda:
 
