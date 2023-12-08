@@ -9,7 +9,7 @@ O protótipo foi realizado no projeto prévio, dando forma ao que foi elaborado 
 
 ### Introdução
 
-Este documento representa um documento técnico abrangente para o aplicativo móvel, meticulosamente desenvolvido utilizando React (JavaScript) e Expo. Aqui, descrevemos detalhadamente a arquitetura, as tecnologias adotadas e as funcionalidades essenciais.
+Este documento representa um documento técnico para o aplicativo móvel, desenvolvido utilizando React (JavaScript) e Expo. Aqui, descrevemos detalhadamente a arquitetura, as tecnologias adotadas e as funcionalidades essenciais.
 
 ### Stack 
 
